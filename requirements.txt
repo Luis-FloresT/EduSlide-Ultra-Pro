@@ -1,0 +1,6 @@
+streamlit
+python-pptx
+pymupdf
+wikipedia
+duckduckgo-search
+Pillow
